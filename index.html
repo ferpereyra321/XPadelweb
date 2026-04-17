@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XPadel | Carbon Dominance</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Space+Grotesk:wght@300;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+</head>
+<body>
+
+    <div id="cursor">
+        <img src="img/pala cur.png" alt="XPadel Cursor">
+    </div>
+
+    <header>
+        <nav class="container">
+            <div class="brand">
+                <img src="img/logo XPadel.png" alt="XPadel Logo" class="logo-nav">
+            </div>
+            <div class="menu">
+                <a href="#productos" class="nav-link">MODELOS</a>
+                <a href="https://wa.me/3541294509" class="btn-cta-nav">CONSULTAR PRECIO</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="badge-estreno">ESTRENO 2026</div>
+                    <h1 class="reveal-top">X-PADEL <br><span class="stroke">ELITE</span></h1>
+                    <p class="reveal-left">Desarrolladas en Córdoba con el carbono 12k más reactivo del mercado. Una pieza de ingeniería diseñada para el dominio total.</p>
+                    <div class="reveal-bottom">
+                        <a href="#productos" class="btn-main">EXPLORAR ADN</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <img src="img/juga.png" alt="XPadel Player" class="main-img reveal-right">
+                </div>
+            </div>
+        </section>
+        <section class="marquee">
+            <div class="marquee-content">
+                <span> CARBONO 12K - EVA SOFT - HIGH PERFORMANCE - CÓRDOBA ARGENTINA - </span>
+                <span> CARBONO 12K - EVA SOFT - HIGH PERFORMANCE - CÓRDOBA ARGENTINA - </span>
+            </div>
+        </section>
+
+        <section id="productos" class="catalog container">
+            <h2 class="section-title reveal-bottom">COLECCIÓN PRO</h2>
+            <div class="product-grid">
+                <div class="product-card reveal-bottom">
+                    <div class="product-img-box">
+                        <img src="img/Gemini_Generated_Image_vtcmgmvtcmgmvtcm.png" alt="Vortex 12k">
+                        <div class="product-overlay">
+                            <h3>VORTEX 12K</h3>
+                            <p>POWER EDITION</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card reveal-bottom">
+                    <div class="product-img-box">
+                        <img src="img/Gemini_Generated_Image_xj7edqxj7edqxj7e.png" alt="Titan X">
+                        <div class="product-overlay">
+                            <h3>TITAN X</h3>
+                            <p>CONTROL EDITION</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-flex">
+            <p>DESIGNED BY <strong>DELTA DIGITAL</strong></p>
+            <p>© 2026 XPadel Córdoba</p>
+        </div>
+    </footer>
+
+    <script>
+        const cursor = document.getElementById('cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.transform = `translate3d(${e.clientX - 25}px, ${e.clientY - 25}px, 0)`;
+        });
+
+        const links = document.querySelectorAll('a, button');
+        links.forEach(link => {
+            link.addEventListener('mouseenter', () => cursor.classList.add('cursor-hover'));
+            link.addEventListener('mouseleave', () => cursor.classList.remove('cursor-hover'));
+        });
+
+        ScrollReveal().reveal('.reveal-top', { origin: 'top', distance: '50px', duration: 1200, delay: 200 });
+        ScrollReveal().reveal('.reveal-left', { origin: 'left', distance: '50px', duration: 1200, delay: 400 });
+        ScrollReveal().reveal('.reveal-right', { origin: 'right', distance: '50px', duration: 1200, delay: 600 });
+        ScrollReveal().reveal('.reveal-bottom', { origin: 'bottom', distance: '50px', duration: 1200, interval: 200 });
+    </script>
+
+</body>
+</html>
